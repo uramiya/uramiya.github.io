@@ -68,7 +68,8 @@ const currentTitle = document.body.dataset.title;
 const titleFiles = {
 "eternal-return": ["../../data/Eternal_Return.json"],
 "blue_archive": ["../../data/blue_archive.json"],
-"stellar_blade": ["../../data/stellar_blade.json"]
+"stellar_blade": ["../../data/stellar_blade.json"],
+"brown_dust_2": ["../../data/brown_dust_2.json"]
 };
 
 const cardFiles = titleFiles[currentTitle] || [];
